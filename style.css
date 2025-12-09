@@ -1,0 +1,72 @@
+ * {
+    text-align: center;
+}
+
+.name {
+    background-color: black;
+    color: white;
+    top: 0px;
+    margin: 50px;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+body{
+    background-color: rgb(179, 239, 239);
+}
+
+.container {
+    height:100%;
+    width: 100%;
+    /* background-color: rgb(109, 109, 47); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.thIcon {
+    height: 200px;
+    width: 500px;
+    /* background-color: rgb(169, 141, 141); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.thIcon div i {
+    font-size: 40px;
+    background-color: rgb(168, 168, 43);
+    border-radius: 50%;
+    margin: 10px;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.thIcon div i:hover{
+    background-color: rgb(165, 165, 197);
+    font-size: 50px;
+}
+.msgCont{
+    background-color:rgb(16, 16, 40);
+    color: white;
+    font-size: 30px;
+    padding: 8px;
+    border-radius: 5px;
+
+}
+.scoreBoard{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px;
+}
+.Score p{
+font-size: 20px;
+}
